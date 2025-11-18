@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <link rel="stylesheet" href="https://pyscript.net/releases/2025.8.1/core.css" />
+     <script type="module" src="https://pyscript.net/releases/2025.8.1/core.js"></script>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"> 
+    <style>
+    h1{
+      font-weight: 600;
+      font-family: Verdana, Tahoma, sans-serif;
+      color:#df1f1f;
+      text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+    }
+    p {
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      margin: 5px 0; 
+      font-size: 16px; 
+      text-align: center;
+      text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.1);
+      font-weight: bold;
+    }
+    body {
+      background-color: #fdfdfd;
+    }
+    .card {
+      border-radius: 1px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+    .card3 {
+      border-radius: 1px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      max-width: 400px; 
+      margin: auto; 
+      padding: 15px;
+    }
+    #output {
+      font-family: "Courier New", monospace;
+      white-space: pre-line; 
+      border-left: 4px solid #198754;
+    }
+    label {
+      font-weight: bold;
+        margin-right: 10px;
+        font-family: Arial, sans-serif;
+        color: #f41818;
+    }
+     input{
+            padding: 10px;
+            margin: 10px 0;
+            width: 100 px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+    </style>
+    <title>GWA CALCULATOR</title>
+</head>
+<body class="container mt-4"> 
+    <h1 class="text-center mb-4">GWA CALCULATOR</h1>
+    <p>Enter your grades and corresponding units below:</p>
+    <div class="row justify-content-center mb-2">
+      <div class="col-12 col-md-auto d-flex align-items-center gap-2 mb-2 mb-md-0">
+        <label for="fname" class="form-label mb-0 me-2">First Name</label>
+        <input type="text" id="fname" class="form-control form-control-sm" placeholder="Enter your first name" />
+      </div>
+      <div class="col-12 col-md-auto d-flex align-items-center gap-2">
+        <label for="lname" class="form-label mb-0 me-2">Last Name</label>
+        <input type="text" id="lname" class="form-control form-control-sm" placeholder="Enter your last name" />
+      </div>
+ <div class="row justify-content-center mb-2">
+    <div class="input-group mb-2">
+        <label for="English" class="form-label mb-0 me-2">English</label>
+      <input type="text" id="English" class="form-control form-control-sm" placeholder="English Grade">
+    </div>
+    
+    <div class="input-group mb-2">
+        <label for ="Filipino" class="form-label mb-0 me-2">Filipino</label>
+      <input type="text" id="Filipino" class="form-control form-control-sm" placeholder="Filipino Grade">
+    </div>
+    
+    <div class="input-group mb-2">
+        <label for="Math" class="form-label mb-0 me-2">Math</label>
+      <input type="text" id="Math" class="form-control form-control-sm" placeholder="Math Grade">
+    </div>
+    
+    <div class="input-group mb-2">
+        <label for="Science" class="form-label mb-0 me-2">Science</label>
+      <input type="text" id="Science" class="form-control form-control-sm" placeholder="Science Grade">
+    </div>
+    
+    <div class="input-group mb-2">
+        <label for="PE" class="form-label mb-0 me-2">PE</label>
+      <input type="text" id="PE" class="form-control form-control-sm" placeholder="PE Grade">
+    </div>
+   
+    <div class="input-group mb-2">
+        <label for="ICT" class="form-label mb-0 me-2">ICT</label>
+      <input type="text" id="ICT" class="form-control form-control-sm" placeholder="ICT Grade">
+    </div>
+
+    
+  <button type="button" py-click="general_weighted_average" class="btn btn-success">Calculate GWA</button>
+  </div>
+    <div id="output" class="output"></div>
+    <div id="student_info" class="output"></div>
+    <div id="summary" class="output"></div>
+  <script type="py" src="main.py"> 
+  </script>
+</body>
+</html>
